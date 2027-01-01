@@ -4,7 +4,7 @@
 
 StepMemNav uses individual steps from earlier trips to plan routes and steer toward coordinates or named objects.
 
-- [Supplementary material (PDF)](supplementary/supplementary_material.pdf) provides additional results and implementation details.
-- [Watch the video (2 min 30 s)](https://stepmemnav-demo-857d.fleecykitten11.chatgpt.site/) for the method, results and navigation examples in simulation.
+- [Supplementary material](supplementary/supplementary_material.pdf) provides additional results and implementation details.
+- [Watch the video](https://stepmemnav-demo-857d.fleecykitten11.chatgpt.site/) for the method, results and navigation examples in simulation.
 
 The source code is being organized for release.
